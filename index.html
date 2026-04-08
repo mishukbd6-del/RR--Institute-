@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RR Institute</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* স্মুথ স্ক্রলিং এনিমেশনের জন্য এই লাইনটি যোগ করা হয়েছে */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        *{ margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif; }
+        body{ background:#0f172a; color:#fff; }
+        nav{ position:fixed; width:100%; top:0; display:flex; align-items:center; justify-content:space-between; padding:18px 40px; background:rgba(0,0,0,0.7); backdrop-filter:blur(10px); z-index:1000; }
+        .logo{ width:50px; height:50px; border-radius:50%; border:2px solid #00ffd5; }
+        nav .menu a{ color:#fff; margin-left:20px; text-decoration:none; transition: 0.3s; }
+        nav .menu a:hover{ color: #00ffd5; }
+        
+        .hero{ height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; background: linear-gradient(135deg,#1e3c72,#2a5298); padding-top:80px; }
+        .hero h1{ font-size:60px; margin-bottom:20px; }
+        .admin-img{ width:200px; height:200px; border-radius:50%; object-fit:cover; border:5px solid #00ffd5; margin-bottom:15px; }
+        .hero p{ margin:5px 0; }
+        .btn{ display:inline-block; margin-top:15px; background:#00ffd5; padding:12px 25px; border-radius:30px; color:#000; text-decoration:none; font-weight:bold; }
+        
+        section{ padding:100px 40px 80px 40px; } /* Padding বাড়ানো হয়েছে যাতে সেকশন হেডার মেনুর নিচে না ঢাকে */
+        
+        .portfolio{ display:grid; grid-template-columns: repeat(auto-fit,minmax(300px,1fr)); gap:25px; margin-top:40px; }
+        .card{ background:#1e293b; padding:25px; border-radius:15px; text-align:center; }
+        .video-box{ background:#000; border-radius:12px; margin-top:15px; padding:5px; position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; }
+        .video-box iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border-radius: 10px; border: none; }
+        
+        .testimonial-container { margin-top: 20px; }
+        .testimonial{ background:#1e293b; padding:15px; margin:10px 0; border-radius:10px; }
+        
+        .cta{ text-align:center; background: linear-gradient(135deg,#00ffd5,#00aaff); color:#000; padding:80px 20px; }
+        .cta-content h2{ font-size:36px; margin-bottom:15px; }
+        .cta-content p{ font-size:18px; margin-bottom:20px; }
+        
+        .contact-box{ max-width:700px; margin:auto; background:#1e293b; padding:25px; border-radius:15px; line-height:1.8; }
+        footer{ text-align:center; padding:20px; background:#020617; }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <img src="logo.png" class="logo">
+    <div class="menu">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<div class="hero" id="home">
+    <h1>RR Institute</h1>
+    <img src="admin2.0.jpg" class="admin-img">
+    <p>Admin: Rifat Ahmed</p>
+    <p>Professional Video Editing services</p>
+    <a href="#contact" class="btn">Hire Me</a>
+</div>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="portfolio">
+        <div class="card">
+            <h3>Video Editing</h3>
+            <p>High-quality professional video editing for all platforms.</p>
+        </div>
+        <div class="card">
+            <h3>Color Grading</h3>
+            <p>Giving your videos a cinematic and professional look.</p>
+        </div>
+        <div class="card">
+            <h3>Motion Graphics</h3>
+            <p>Engaging animations to make your content stand out.</p>
+        </div>
+    </div>
+</section>
+
+<section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="portfolio">
+
+        <div class="card">
+            <h3>Gym & fitness</h3>
+            <div class="video-box"><iframe src="https://www.youtube.com/embed/nSBhQyWXJyA" allowfullscreen></iframe></div>
+            <div class="video-box"><iframe src="https://www.youtube.com/embed/47Wo0cxaW4E" allowfullscreen></iframe></div>
+            <div class="video-box"><iframe src="https://www.youtube.com/embed/C2tbAthIQX0" allowfullscreen></iframe></div>
+        </div>
+
+        <div class="card">
+            <h3>Real Estate</h3>
+            <div class="video-box"><iframe src="https://www.youtube.com/embed/6HX5yciO67s" allowfullscreen></iframe></div>
+            <div class="video-box"><iframe src="https://www.youtube.com/embed/O2JGFt4lvq4" allowfullscreen></iframe></div>
+            <div class="video-box"><iframe src="https://www.youtube.com/embed/a38tvVXIpYo" allowfullscreen></iframe></div>
+        </div>
+
+        <div class="card">
+            <h3>Reels & TikTok</h3>
+            <div class="video-box"><iframe src="https://www.youtube.com/embed/lhWsDEmV5CE" allowfullscreen></iframe></div>
+            <div class="video-box"><iframe src="https://www.youtube.com/embed/OrbGDw-7M3g" allowfullscreen></iframe></div>
+            <div class="video-box"><iframe src="https://www.youtube.com/embed/hZRX0eAp9h4" allowfullscreen></iframe></div>
+        </div>
+
+        <div class="card">
+            <h3>Brand promotional</h3>
+            <div class="video-box"><iframe src="https://www.youtube.com/embed/lLyH_MpPJ38" allowfullscreen></iframe></div>
+            <div class="video-box"><iframe src="https://www.youtube.com/embed/QwUBnKNtO3E" allowfullscreen></iframe></div>
+            <div class="video-box"><iframe src="https://www.youtube.com/embed/6v4VWSmp3W8" allowfullscreen></iframe></div>
+        </div>
+
+        <div class="card">
+            <h3>Travel</h3>
+            <div class="video-box"><iframe src="https://www.youtube.com/embed/62jAw-ks34I" allowfullscreen></iframe></div>
+            <div class="video-box"><iframe src="https://www.youtube.com/embed/8Jxn5V6NjxM" allowfullscreen></iframe></div>
+            <div class="video-box"><iframe src="https://www.youtube.com/embed/sJLK_gyiccc" allowfullscreen></iframe></div>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Clients Feedback</h2>
+    <div class="testimonial-container">
+        <div class="testimonial">Alex (Ukraine) ⭐ 4.8</div>
+        <div class="testimonial">Sonia (USA) ⭐ 5</div>
+        <div class="testimonial">Aman (Pakistan) ⭐ 5</div>
+        <div class="testimonial">Rani (Pakistan) ⭐ 4.9</div>
+        <div class="testimonial">Nikita (India) ⭐ 5</div>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="cta-content">
+        <h2>Ready to Grow Your Brand?</h2>
+        <p>Contact me for premium video editing services</p>
+        <a href="#contact" class="btn">Contact Now</a>
+    </div>
+</section>
+
+<section id="contact">
+    <h1>Contact</h1>
+    <div class="contact-box">
+        <p>Email: mishukbd6@gmail.com</p>
+        <p>WhatsApp: +8801331930568</p>
+        <p>Location: Rangpur, Bangladesh</p>
+        <p>ZIP Code: 5400</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 RR Institute | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
